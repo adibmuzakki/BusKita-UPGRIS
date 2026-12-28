@@ -1,0 +1,57 @@
+.admin-wrap {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px 0
+}
+
+.stats .card strong {
+    display: block;
+    font-size: 25px;
+    color: #176b4a;
+    margin-top: 7px
+}
+
+.table-wrap {
+    overflow-x: auto;
+    background: white;
+    border: 1px solid #e2e8e4;
+    border-radius: 9px;
+    margin: 15px 0 25px
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 13px
+}
+
+th,
+td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e5ebe7;
+    white-space: nowrap
+}
+
+th {
+    background: #edf4ef;
+    color: #526057
+}
+
+.danger {
+    background: #fff0ee;
+    color: #b63f35
+}
+
+@media(max-width:700px) {
+    .stats {
+        grid-template-columns: 1fr
+    }
+}

@@ -1,0 +1,43 @@
+.booking-list {
+    display: grid;
+    gap: 13px
+}
+
+.booking-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: center
+}
+
+.booking-card h3 {
+    margin: 0 0 8px;
+    font-size: 17px
+}
+
+.booking-card p {
+    margin: 4px 0;
+    color: #77837b;
+    font-size: 13px
+}
+
+.booking-right {
+    text-align: right
+}
+
+.booking-right strong {
+    display: block;
+    color: #176b4a;
+    margin-bottom: 8px
+}
+
+@media(max-width:700px) {
+    .booking-card {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .booking-right {
+        text-align: left
+    }
+}

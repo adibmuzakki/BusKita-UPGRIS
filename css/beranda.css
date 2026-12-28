@@ -1,0 +1,80 @@
+.hero {
+    background: #e9f3ed;
+    border-radius: 14px;
+    padding: 55px 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px
+}
+
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 10px 0;
+    color: #20372b
+}
+
+.hero h1 span {
+    color: #176b4a
+}
+
+.hero p {
+    color: #66756b;
+    line-height: 1.7;
+    max-width: 470px
+}
+
+.hero-art {
+    font-size: 110px;
+    background: #d8e9dd;
+    border-radius: 50%;
+    width: 220px;
+    height: 220px;
+    display: grid;
+    place-items: center
+}
+.hero-art img {
+    width: 200%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+.quick-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 22px
+}
+
+.quick-info .card strong {
+    display: block;
+    font-size: 22px;
+    color: #176b4a;
+    margin-top: 7px
+}
+
+@media(max-width:700px) {
+    .hero {
+        padding: 32px 22px;
+        flex-direction: column;
+        align-items: flex-start
+    }
+
+    .hero h1 {
+        font-size: 32px
+    }
+
+    .hero-art {
+        width: 150px;
+        height: 150px;
+        font-size: 75px;
+        align-self: center
+    }
+
+    .quick-info {
+        grid-template-columns: 1fr
+    }
+}
